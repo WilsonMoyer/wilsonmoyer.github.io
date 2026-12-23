@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atmospheric water harvesting testbed</title>
+<meta name="claude:search" content="Project page for a desiccant-based atmospheric water harvesting device designed, built and tested as a Princeton independent research project. Covers the challenge, design and sensors, and results, with sketches, CAD, live data and photos. Navy and green portfolio styling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Wilson Moyer home">
+      <img class="w" src="img/shared/logo/gear-w.png" alt="">
+      <img class="m" src="img/shared/logo/gear-m.png" alt="">
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#professional">Professional</a>
+      <a href="index.html#portfolio" aria-current="page">Portfolio</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="project-hero">
+  <div class="wrap">
+    <a class="back" href="index.html#portfolio">&larr; Portfolio</a>
+    <h1>Analyzing Sorption Atmospheric Water Harvesting Methods with a Modular Low-Cost Testbed</h1>
+    <p class="when">Spring 2026 – Present</p>
+    <p>Independent research project conducted in Princeton which involved designing, building, testing, and analyzing a desiccant-based atmospheric water harvesting device.</p>
+  </div>
+</div>
+
+<section class="step">
+  <div class="wrap">
+    <div class="stats" aria-label="Key results">
+      <div class="stat"><b>97 g</b><span>water harvested</span></div>
+      <div class="stat"><b>4.5 h</b><span>test run</span></div>
+      <div class="stat"><b>4.7 kWh/kg</b><span>energy per kg of water</span></div>
+      <div class="stat"><b>&lt; $600</b><span>prototype cost</span></div>
+      <div class="stat"><b>250 × 250 mm</b><span>footprint</span></div>
+    </div>
+    <h2>Challenge</h2>
+    <div class="side-fig">
+    <p>In this project, I developed a versatile and portable source of fresh water by harvesting water directly from the air. Atmospheric water harvesting can provide water security in locations that lack traditional water sources, such as regions with little rainfall. Desiccant-based atmospheric water harvesting functions in low-humidity environments by first trapping (adsorbing) moisture in a desiccant and then releasing (desorbing) and condensing the water. My objectives for this project were to develop a low-cost, functional, and modular testbed that can be iterated upon to study the efficiency of desiccant-based atmospheric water harvesting.</p>
+    <figure class="figs">
+      <div><img src="img/projects/atmospheric-water-harvester/original-sketch.jpg" alt="Hand-drawn preliminary sketch of the water harvester"><figcaption>Preliminary sketch</figcaption></div>
+    </figure>
+    </div>
+  </div>
+</section>
+
+<section class="step band-mist">
+  <div class="wrap">
+    <h2>Action</h2>
+    <p>I designed the modular testbed in Fusion 360. The design functions in two stages. The first functions by flowing cool air over silica gel beads, permitting them to adsorb its water. The second stage flows hot air by the silica, forcing it to release its water, producing warm, humid air that can subsequently be cooled to condense the water. In order to permit rapid prototyping and modification, I designed a modular interface between components of a stacked duct design. This promoted an iterative design process. When testing indicated that the copper tubing heat exchanger was insufficient for desorbing the water from the silica desiccant, the modular design permitted me to quickly replace the heat exchanger with a much more effective fin-tube heat exchanger.</p>
+    <p>In order to monitor, test, and evaluate the design, I mounted 2 SHT31X humidity and temperature sensors in each chamber of the duct. For calculating the efficiency of the design, I stationed a flow meter in the water inlet of the heat exchangers and two thermistors at each inlet and outlet. I collected this data using an Arduino and displayed the results in real time using Python.</p>
+    <div class="figs">
+      <figure><img src="img/projects/atmospheric-water-harvester/assembly-render.png" alt="CAD render of the stacked, modular duct assembly"><figcaption>Atmospheric water harvester CAD</figcaption></figure>
+      <figure><img src="img/projects/atmospheric-water-harvester/desorption-run-plot.png" alt="Plot of live sensor measurements during a full desorption run"><figcaption>Live measurement display</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="step">
+  <div class="wrap">
+    <h2>Results</h2>
+    <p>The atmospheric water harvester successfully harvested 97 grams of water in 4.5 hours, achieving an efficiency of 4.7 kWh per kg of water harvested. The prototype cost under $600, and fit within a 250 x 250 mm footprint for ease of additive manufacturing. As a culmination of the independent work project, I wrote a 46-page paper outlining the engineering design process, which can be viewed <a href="docs/Wilson_Moyer_AWH_Report.pdf">here</a>.</p>
+    <figure class="figs">
+      <div><img src="img/projects/atmospheric-water-harvester/finished-device.jpg" alt="Finished atmospheric water harvesting device with sensors, tubing and a live data screen"><figcaption>Finished atmospheric water harvesting device</figcaption></div>
+    </figure>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Wilson Moyer</span><a href="index.html#contact">Contact</a></div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sun tracking and solar forecasting</title>
+<meta name="claude:search" content="Project page for a Raspberry Pi sun-tracking device and neural network for forecasting solar power output.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body id="top-of-page">
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Wilson Moyer home">
+      <img class="w" src="img/shared/logo/gear-w.png" alt="">
+      <img class="m" src="img/shared/logo/gear-m.png" alt="">
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#professional">Professional</a>
+      <a href="index.html#portfolio" aria-current="page">Portfolio</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="project-hero">
+  <div class="wrap">
+    <a class="back" href="index.html#portfolio">&larr; Portfolio</a>
+    <h1>Applying Machine Learning to Forecast Solar Production and Reduce Reliance on Fossil Fuels</h1>
+    <p class="when">Fall 2022 – Spring 2023</p>
+    <p class="slot" data-slot="sun-intro">Project that involved building a sun-tracking device and coding a neural network in Python without using libraries. Ultimately worked towards improving the reliability of renewable energy sources through predicting short-term solar energy supply.</p>
+    <ul class="stats">
+      <li><b>3,238</b><span>sets of solar readings and sky images collected</span></li>
+      <li><b>40%</b><span>mean error of the trained network, down from 4,300% untrained</span></li>
+      <li><b>22.3%</b><span>median error on held-out testing data</span></li>
+      <li><b>10</b><span>awards across the Denver Metro and Colorado science fairs</span></li>
+    </ul>
+  </div>
+</div>
+<section class="step">
+  <div class="wrap">
+    <div class="split">
+      <div class="txt">
+        <h2 class="slot" data-slot="sun-1-heading">Challenge</h2>
+        <p class="slot" data-slot="sun-1-text">The intermittency (inconsistent production) of renewable energy is a problem which must be solved before renewable energy sources can become ubiquitous. The issue of focus for this project was the forecasting of energy supply from intermittent renewable energy sources. Current approaches leverage satellite forecasts to predict energy availability. This project sought to improve the precision, economic viability, and accuracy of these predictions with an image-based method of solar forecasting.</p>
+      </div>
+      <div class="art">
+        <figure><img src="img/projects/sun-tracking/solar-intermittency.png" alt="Line chart of solar power output in milliwatts versus time of day, showing sharp swings"><figcaption>Example of solar intermittency (data collected 1/25/2023)</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="step band-mist">
+  <div class="wrap">
+    <div class="split rev">
+      <div class="txt">
+        <h2 class="slot" data-slot="sun-2-heading">Action</h2>
+        <p class="slot" data-slot="sun-2-text">This research involved engineering a device with Raspberry Pi that could predict short-term solar power production. The hardware component involved a solar tracker with a camera and solar power output sensor. The tracker had two axes of rotation, one of which to adjust for the time of year and the other to track the sun across the sky during the day. The mechanism used NOAA solar path calculations combined with the sun tracker’s position, current date, and time of day to determine where the sun was in the sky and position the sensors accordingly.</p>
+        <p class="slot">The project involved coding a Python Deep Feed Forward (DFF) neural network machine learning algorithm from scratch with no libraries. The DFF network operated by taking the images of the sun and solar power readings as numerical inputs and progressing them through a series of equations. The equations produced a numerical predicted output value which was compared with the actual output in order to modify the equations, gradually improving the neural network’s accuracy.</p>
+      </div>
+      <div class="art">
+        <figure><img src="img/projects/sun-tracking/sun-tracker.jpg" alt="Sun-tracker with a camera and solar panel on two rotating axes, mounted between two wooden uprights in a window"><figcaption>Functional sun-tracker</figcaption></figure>
+        <figure><a class="zoomlink" href="#nn-structure"><img src="img/projects/sun-tracking/neural-network-structure.png" alt="Diagram of the neural network: inputs, three hidden layers and one output"></a><figcaption>Neural network structure, science fair demonstration (click to zoom in)</figcaption></figure>
+<div class="lightbox" id="nn-structure"><a href="#top-of-page" aria-label="Close"><img src="img/projects/sun-tracking/neural-network-structure.png" alt="Diagram of the neural network: inputs, three hidden layers and one output"></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="step">
+  <div class="wrap">
+    <div class="split">
+      <div class="txt">
+        <h2 class="slot" data-slot="sun-3-heading">Results</h2>
+        <p class="slot" data-slot="sun-3-text">The device successfully tracked the sun, collecting 3,238 sets of solar readings and sky images. The untrained network had an average error of 4,300%, and testing data indicated that the trained neural network had a mean error of 40% and median error of 22.3%. Although these values leave room for improvement, they validate both the effectiveness of the neural network and the accuracy of the sun-tracking device. With increased computing power that would permit a larger neural network along with some adjustments, this project could be expanded to predict the available solar power in a field setting.</p>
+      </div>
+      <div class="art">
+        <figure><a class="zoomlink" href="#nn-results"><img src="img/projects/sun-tracking/neural-network-results.png" alt="Neural network training error, error distribution and testing statistics"></a><figcaption>Neural network results trained and tested on solar tracking data (click to zoom in)</figcaption></figure>
+<div class="lightbox" id="nn-results"><a href="#top-of-page" aria-label="Close"><img src="img/projects/sun-tracking/neural-network-results.png" alt="Neural network training error, error distribution and testing statistics"></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="step band-mist">
+  <div class="wrap">
+    <div class="txt">
+      <h2 class="slot" data-slot="sun-4-heading">Awards</h2>
+      <p class="slot" data-slot="sun-4-text">This independent research project competed in the Denver Metro Regional Science and Engineering Fair in 2023, and progressed to the Colorado Science and Engineering Fair. It won the following awards:</p>
+      <div class="awards">
+        <div>
+          <h3>Colorado Science and Engineering Fair</h3>
+          <ul>
+            <li>2nd Place Energy Project</li>
+            <li>Excellence in Energy Achievement Award (Colorado State University)</li>
+            <li>Excellence in Earth Sciences Award (Rocky Mountain Association of Geologists)</li>
+            <li>Chemistry CO2 &amp; Greenhouse Gas Reduction Award (Science Toy Magic, LLC)</li>
+            <li>Andy Keller Memorial Award (Society of Manufacturing Engineers, Colorado Chapter 354)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Denver Metro Regional Science and Engineering Fair</h3>
+          <ul>
+            <li>3rd Place Chemistry, Energy and Physics Project</li>
+            <li>NASA Earth System Science Award</li>
+            <li>Naval Science Award</li>
+            <li>1st Place National Security Agency Award</li>
+            <li>1st Place Kilpatrick Townsend &amp; Stockton LLP Award</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Wilson Moyer</span><a href="index.html#contact">Contact</a></div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

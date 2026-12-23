@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wilson Moyer portfolio</title>
+<meta name="claude:search" content="Personal portfolio site of a mechanical engineering student at Princeton. Home page with a short bio, skills, project cards, experience timeline, publications and contact link. Navy and green design with two header gears that spin as the page scrolls.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Wilson Moyer home">
+      <img class="w" src="img/shared/logo/gear-w.png" alt="">
+      <img class="m" src="img/shared/logo/gear-m.png" alt="">
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="#professional">Professional</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="photo" role="img" aria-label="Wilson Moyer smiling in a white shirt and floral tie in front of green leaves"></div>
+  <div class="wrap">
+    <div>
+      <h1>Wilson<br>Moyer</h1>
+      <p>Mechanical Engineer Attending Princeton University</p>
+    </div>
+  </div>
+</div>
+
+<section id="professional" class="photo-band band-bench parallax">
+  <div class="pclip" aria-hidden="true"><div class="pbg"></div></div>
+  <div class="intro">
+    <div class="wrap">
+      <div class="panel intro-panel">
+        <p class="eyebrow" style="text-align:center">01 Professional</p>
+        <p class="lede">I'm a student at Princeton University with a passion for learning, engineering, and making the world a better place. I have conducted research on photovoltaics, atmospheric water harvesting, and computational biology. I love 3D design, building things with my hands, and coding. I enjoy learning new things, expanding my skill set, and using what I know to help those around me.</p>
+        <p class="actions"><a class="btn" href="https://www.youtube.com/watch?v=iG-j5jQKyPk&amp;t=1s">View my recent TEDx talk</a> <a class="btn ghost" href="docs/Wilson_Moyer_Resume.pdf">Download resume</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap skills-wrap">
+      <div class="panel">
+        <h3 class="eyebrow">My skillset</h3>
+        <ul class="pills">
+        <li class="cad" tabindex="0" data-src="Princeton Design">Creo</li><li class="cad" tabindex="0" data-src="Certified SOLIDWORKS Associate">SOLIDWORKS</li><li class="cad" tabindex="0" data-src="Princeton Independent Work">Fusion 360</li><li class="cad" tabindex="0" data-src="Princeton Design">FEA</li><li class="cad" tabindex="0" data-src="Princeton Design">Engineering Drawing</li><li class="cad" tabindex="0" data-src="Led Onshape CAD trainings in robotics">Onshape</li>
+        <li class="code" tabindex="0" data-src="SERIS">Python</li><li class="code" tabindex="0" data-src="Princeton Data Structures and Algorithms">Java</li><li class="code" tabindex="0" data-src="Princeton Computing Systems">C/C++</li><li class="code" tabindex="0" data-src="NOAA Internship">MATLAB</li>
+        <li class="fab" tabindex="0" data-src="Princeton Design">Manual Machining</li><li class="fab" tabindex="0" data-src="Princeton Design">Automated Machining</li><li class="fab" tabindex="0" data-src="Personal Projects">3D Printing</li><li class="fab" tabindex="0" data-src="SERIS">Laboratory Research</li>
+        <li class="elec" tabindex="0" data-src="Senior Thesis">Raspberry Pi</li><li class="elec" tabindex="0" data-src="Princeton Independent Work">Arduino</li><li class="elec" tabindex="0" data-src="Princeton Design">Controls Design</li><li class="elec" tabindex="0" data-src="Princeton Independent Work">Circuit Design</li>
+        <li class="meth" tabindex="0" data-src="Princeton Independent Work">Research Methodology</li><li class="meth" tabindex="0" data-src="Princeton Summer Internship 2026">Quantitative Data Analysis</li><li class="meth" tabindex="0" data-src="Princeton Independent Work">Experimental Design</li><li class="meth" tabindex="0" data-src="NOAA">Technical Writing</li>
+        <li class="ml" tabindex="0" data-src="Princeton Summer Internship 2026">Neural Networks</li><li class="ml" tabindex="0" data-src="Senior Thesis">Simulation</li><li class="ml" tabindex="0" data-src="SERIS">Machine Learning</li>
+        <li class="off" tabindex="0" data-src="SERIS">Microsoft Office</li><li class="off" tabindex="0" data-src="Engineers Without Borders">Project Management</li>
+      </ul>
+      </div>
+  </div>
+</section>
+
+<section id="portfolio" class="band-mist">
+  <div class="wrap">
+    <p class="eyebrow">02 Portfolio</p>
+    <h2 class="section-title">My work</h2>
+    <div class="cards">
+      <a class="card" href="atmospheric-water-harvester.html">
+        <img src="img/projects/atmospheric-water-harvester/finished-device.jpg" alt="Finished atmospheric water harvesting device on a lab bench with sensors and tubing">
+        <div class="body"><h3>Atmospheric Water Harvesting</h3><p class="when">Spring 2026 – Present</p><p>A modular, low-cost testbed that pulls drinking water out of the air.</p></div>
+      </a>
+      <a class="card" href="ewb-bolivia.html">
+        <img src="img/projects/ewb-bolivia/river-two-students.jpg" alt="Two Engineers Without Borders members collecting a water sample at a river in Bolivia" style="object-position:50% 80%">
+        <div class="body"><h3>Engineers Without Borders</h3><p class="when">Fall 2023 – Present</p><p class="slot" data-slot="card-ewb">Ongoing project to develop a clean water supply for Chalana Vieja in Bolivia, where I served as Project Manager</p></div>
+      </a>
+      <a class="card" href="mpala-internship.html">
+        <img src="img/projects/mpala-zebra/zebra-chasing.jpg" alt="Drone view of zebras running with tracking labels">
+        <div class="body"><h3>Mpala Research Internship</h3><p class="when">Summer 2026</p><p>Computational biology for ungulate and baboon behavior studies in Kenya.</p></div>
+      </a>
+      <a class="card" href="kresling-salp.html">
+        <img src="img/projects/kresling/cad-render.png" alt="CAD model of the Kresling origami chassis">
+        <div class="body"><h3>Bioinspired Kresling Salp</h3><p class="when">Fall 2025</p><p>An underwater robot driven by origami actuation.</p></div>
+      </a>
+      <a class="card" href="search-and-rescue-robot.html">
+        <img src="img/projects/search-and-rescue-robot/babybot-photo.jpg" alt="Orange and black Baby Bot robot with its medkit deployment mechanism on a gym floor">
+        <div class="body"><h3>Search and Rescue Robot</h3><p class="when">Fall 2025</p><p class="slot" data-slot="card-sar">Group project to design, build, and test a search and rescue robot pair capable of delivering a medical kit to a receptacle</p></div>
+      </a>
+      <a class="card" href="weight-rack.html">
+        <img src="img/projects/weight-rack/rack-render-loaded.png" alt="CAD model of the weight rack loaded with weights and a bar">
+        <div class="body"><h3>Weight Rack Design</h3><p class="when">Spring 2025</p><p class="slot" data-slot="card-rack">Independent project for an Engineering Design course involving designing and simulating a weight rack in Creo</p></div>
+      </a>
+      <a class="card" href="nasa-hunch.html">
+        <img src="img/projects/nasa-hunch/mirror-prototype-test.jpg" alt="Prototype collapsible parabolic mirror outdoors">
+        <div class="body"><h3>NASA HUNCH</h3><p class="when">Fall 2022 – Spring 2023</p><p class="slot" data-slot="card-hunch">NASA contract work that consisted of designing, building, and testing a collapsible parabolic mirror to aid in materials access on the moon for building habitats.</p></div>
+      </a>
+      <a class="card" href="sun-tracking.html">
+        <img src="img/projects/sun-tracking/sun-tracker-card.jpg" alt="Sun-tracker with a camera and solar panel on gears between two wooden uprights">
+        <div class="body"><h3>Sun Tracking</h3><p class="when">Fall 2022 – Spring 2023</p><p class="slot" data-slot="card-sun">Project that involved building a sun-tracking device and coding a neural network in Python without using libraries.</p></div>
+      </a>
+      <a class="card" href="making.html">
+        <img src="img/projects/making/plaque.jpg" alt="CNC-milled aluminum Princeton shield on an oak base">
+        <div class="body"><h3>Making</h3><p class="slot" data-slot="card-making">Personal projects that I’ve made using metalworking, laser-cutting, and 3D printing</p></div>
+      </a>
+    </div>
+    <p class="more-exp">Research and industry experience, including work with NOAA and SERIS: <a href="#experience">see my experience timeline &rarr;</a></p>
+  </div>
+</section>
+
+<section id="experience" class="photo-band band-mountain">
+  <div class="wrap">
+    <div class="center-title">
+      <p class="eyebrow">03 Experience</p>
+      <h2 class="section-title">Experience</h2>
+    </div>
+    <div class="panel pubs-panel">
+      <h2 class="pubs-title">Publications and presentations</h2>
+      <div class="pubs-cols">
+        <div><h3>Papers in preparation</h3><p>Moyer, W., and Califf, S. “Statistical Comparison of Sub-Auroral Polarization Streams Observed by DMSP and the Van Allen Probes from 2013-2017.” (In preparation)</p><h3>Publications, non-peer reviewed</h3><p>Moyer, W., Patil, N., Toffoli, E., Hadi, N., Guan, A., and Goings, S. “Drought Monitoring with Drones: A Hundred Fields at a Time.” NASA Technical Memorandum, Nov. 2022. <a href="https://ntrs.nasa.gov/citations/20220014853">ntrs.nasa.gov/citations/20220014853</a></p>
+    <p>Moyer, W., and Meggers, F. “Analyzing Adsorptive Atmospheric Water Harvesting Methods with a Modular Low-Cost Testbed.” Princeton University Independent Work Report, April 2026. (unpublished)</p></div>
+        <div><h3>Oral presentations, on campus</h3><p>“How Chaos Spreads Kindness,” TEDxPrincetonU, March 2026</p><h3>Poster presentations</h3><p>Moyer, W., Hadiwidjaja, S., Koehl, P., and Clement, C.E. “Tandem Cells for BIPV: Predicting Color Induced Inter- and Intracell Current Mismatch for Perovskite/Silicon 2T Tandem Cells.” International Photovoltaic Science and Engineering Conference, Bangkok, November 2025. (Best Poster Award)</p>
+    <p>Moyer, W. and Califf, S. “Investigation of Magnetic Mapping between the High-Latitude Ionosphere and Equatorial Magnetosphere Using Conjugate Spacecraft Observations.” American Geophysical Union Annual Meeting, Washington DC, December 2024.</p></div>
+      </div>
+    </div>
+    <div class="peak-gap" aria-hidden="true"></div>
+    <h2 class="recent-title">Recent Work</h2>
+    <ol class="tl">
+      <li><span class="yr">2026</span><h3>Princeton Independent Work Class</h3><p class="role">Student Researcher</p><p>I designed, prototyped, and tested a functioning atmospheric water harvesting prototype. I designed the prototype in Fusion 360, and analyzed it for water harvesting efficiency. The finished prototype harvested 97 grams of water in 4.5 hours, and had an efficiency of 4.7 kWh per kg of water harvested. <a href="atmospheric-water-harvester.html">See more here.</a></p></li>
+      <li><span class="yr">2026</span><h3>Princeton High Meadows Environmental Institute</h3><p class="role">Research Intern</p><p>I conducted field research on zebra collective behavior and developed code to post-process and analyze zebra motion from drone footage. The video-processing code reduced a procedure that took 15 minutes per 3 GB video to one which took 30 seconds. In the second half of the internship, I built a tool in Python to efficiently annotate baboon behavior to match with accelerometer data from their collars.</p></li>
+      <li><span class="yr">2025</span><h3>Solar Energy Research Institute of Singapore</h3><p class="role">Photovoltaic Research Intern</p><p>I developed code to characterize the efficiency of aesthetic solar panel designs. This internship involved conducting laboratory work, building machine-learning models, and designing image processing software in order to promote sustainable energy development.</p></li>
+      <li><span class="yr">2024</span><h3>NOAA</h3><p class="role">Research Software Developer</p><p>I implemented a Runge-Kutta Integrator to trace the Earth's magnetic field lines down to cm precision, and developed field-line tracing algorithm with O(n) time cost, 130x faster than brute-force method. Our ultimate goal is to write a paper on Sub-Auroral Polarization Streams (SAPS) to publish in a scientific journal.</p></li>
+      <li><span class="yr">2022 to 2023</span><h3>NASA</h3><p class="role">Contract Engineer</p><p>I developed a collapsible parabolic trough mirror to melt polyethylene to mix with lunar regolith for material production and habitat construction on the moon. Our project also featured in <a href="https://www.cbsnews.com/amp/colorado/news/nasa-colorado-high-school-students-hunch-program/">Channel 4 CBS News</a>.</p></li>
+      <li><span class="yr">2022</span><h3>NASA</h3><p class="role">Intern</p><p>I researched the viability of drone deployment for drought management. This involved prototyping a drone with instruments and calculations as well as writing a report which NASA <a href="https://ntrs.nasa.gov/citations/20220014853">published on their site</a>.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="photo-band parallax band-tools">
+  <div class="pclip" aria-hidden="true"><div class="pbg pbg-tools"></div></div>
+  <div class="wrap">
+    <div class="contact-card">
+      <p class="eyebrow">04 Contact</p>
+      <h2 class="section-title">Contact</h2>
+      <p class="lede">Feel free to contact me for more information on my skills, projects, and experience.</p>
+      <a class="btn" href="https://www.linkedin.com/in/wilsonmoyer">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Wilson Moyer</span></div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

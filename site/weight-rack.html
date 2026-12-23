@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weight rack design</title>
+<meta name="claude:search" content="Project page for a weight rack design project with Creo CAD and simulation images.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body id="top-of-page">
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Wilson Moyer home">
+      <img class="w" src="img/shared/logo/gear-w.png" alt="">
+      <img class="m" src="img/shared/logo/gear-m.png" alt="">
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#professional">Professional</a>
+      <a href="index.html#portfolio" aria-current="page">Portfolio</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="project-hero">
+  <div class="wrap">
+    <a class="back" href="index.html#portfolio">&larr; Portfolio</a>
+    <h1>Weight Rack Design</h1>
+    <p class="when">Spring 2025</p>
+    <p class="slot" data-slot="rack-intro">This was an assignment for my Engineering Design course. This project gave me an opportunity to build skills in design, finite element analysis, and with constructing a realistic bill of materials (BOM) for an engineering project.</p>
+    <ul class="stats">
+      <li><b>204 lb</b><span>total weight, under the 250 lb limit</span></li>
+      <li><b>$781.55</b><span>raw material cost, all from McMaster-Carr</span></li>
+      <li><b>10×</b><span>FEA safety factor (31 MPa peak vs. 317 MPa yield)</span></li>
+      <li><b>0.2 mm</b><span>max deflection in the simulated loaded-bar case</span></li>
+    </ul>
+  </div>
+</div>
+
+<section class="step">
+  <div class="wrap">
+    <div class="split">
+      <div class="txt">
+        <h2 class="slot" data-slot="rack-1-heading">Challenge</h2>
+        <p class="slot" data-slot="rack-1-text">The task for this assignment was to build a weight rack capable of storing weights and a bar. The project required that we propose a design that could be built easily from parts (on McMaster Carr) and that we analyze the deflection and stress of the weight rack under loading to ensure that it would safely hold the weights.</p>
+      </div>
+      <div class="art">
+        <figure><img src="img/projects/weight-rack/rack-render-loaded.png" alt="CAD model of the weight rack with weights racked"><figcaption>CAD model of the weight rack with the weights racked</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="step band-mist">
+  <div class="wrap">
+    <div class="split rev">
+      <div class="txt">
+        <h2 class="slot" data-slot="rack-2-heading">Action</h2>
+        <p class="slot" data-slot="rack-2-text">I proposed a hybrid weight rack and bar rack which would support both storing weights and racking a bar to support bench presses and other bar-related exercises. I designed an assembly of McMaster Carr parts in Creo and I produced detailed engineering drawings of the individual parts and the assembly as a whole to outline how to produce the weight rack. To ensure that the bar rack would safely hold the weights without the bar falling, I conducted center-of-mass analysis of the bar under normal and worst-case loading.</p>
+      </div>
+      <div class="art">
+        <figure><img src="img/projects/weight-rack/center-of-mass-bar-worst-case.png" alt="Creo center-of-mass analysis of the bar with weights stacked on one end"><figcaption>Center of mass analysis of the bar and weights under worst case loading to ensure safe racking</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="sheets" style="margin-top:34px">
+      <figure><a class="zoomlink" href="#rack-draw-1"><img src="img/projects/weight-rack/drawing-full-assembly.png" alt="Engineering drawing of the welded weight rack assembly with part callouts and dimensions"></a><figcaption>Welded assembly drawing: bill of materials callouts and key dimensions (click to zoom in)</figcaption></figure>
+      <figure><a class="zoomlink" href="#rack-draw-2"><img src="img/projects/weight-rack/drawing-front-diagonal.png" alt="Engineering drawing of the front diagonal tube with dimensions, miter angle and tolerances"></a><figcaption>Front diagonal part drawing with dimensions and tolerances (click to zoom in)</figcaption></figure>
+      <figure><a class="zoomlink" href="#rack-draw-3"><img src="img/projects/weight-rack/drawing-welded-side.png" alt="Engineering drawing of the welded rack side view with weld symbols"></a><figcaption>Welded rack side view with weld symbols (click to zoom in)</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="step">
+  <div class="wrap">
+    <div class="split wide">
+      <div class="txt">
+        <h2 class="slot" data-slot="rack-3-heading">Result</h2>
+        <p class="slot" data-slot="rack-3-text">From FEA that I conducted in Creo, the rack would safely be able to hold the weights (0.2 mm maximum deflection, 31 MPa max stress, safety factor of about 10). The rack requires easily sourced steel tubing and costs $781.55 from raw materials. Overall, revising my simulations and drawings from my instructors' feedback helped me gain a strong intuition for engineering design and drawings as well as skills in FEA.</p>
+      </div>
+      <div class="art fea">
+        <figure><img src="img/projects/weight-rack/fea-setup-top-heavy.png" alt="FEA setup, top-heavy loaded rack"><figcaption>FEA setup: top-heavy loaded rack</figcaption></figure>
+        <figure><img src="img/projects/weight-rack/stress-top-heavy.png" alt="Simulated stress, top-heavy loaded rack"><figcaption>Stress of the top-heavy loaded rack (peak 4.5 ksi, 31 MPa)</figcaption></figure>
+        <figure><img src="img/projects/weight-rack/fea-setup-racked-bar.png" alt="FEA setup, racked bar with weights"><figcaption>FEA setup: racked bar with weights</figcaption></figure>
+        <figure><img src="img/projects/weight-rack/stress-loaded-rack.png" alt="Simulated stress, racked bar with weights"><figcaption>Stress of the racked bar with weights (peak 1.9 ksi, 13 MPa)</figcaption></figure>
+      <p class="fignote">Bar not shown in FEA.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="rack-draw-1"><a href="#top-of-page" aria-label="Close"><img src="img/projects/weight-rack/drawing-full-assembly.png" alt="Engineering drawing of the welded weight rack assembly with part callouts and dimensions"></a></div>
+<div class="lightbox" id="rack-draw-2"><a href="#top-of-page" aria-label="Close"><img src="img/projects/weight-rack/drawing-front-diagonal.png" alt="Engineering drawing of the front diagonal tube with dimensions, miter angle and tolerances"></a></div>
+<div class="lightbox" id="rack-draw-3"><a href="#top-of-page" aria-label="Close"><img src="img/projects/weight-rack/drawing-welded-side.png" alt="Engineering drawing of the welded rack side view with weld symbols"></a></div>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Wilson Moyer</span><a href="index.html#contact">Contact</a></div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

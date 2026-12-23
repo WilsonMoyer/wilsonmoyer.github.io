@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search and rescue robot pair</title>
+<meta name="claude:search" content="Project page for a search and rescue robot team project with Baby Bot photos, medkit deployment drawings and a video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Wilson Moyer home">
+      <img class="w" src="img/shared/logo/gear-w.png" alt="">
+      <img class="m" src="img/shared/logo/gear-m.png" alt="">
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#professional">Professional</a>
+      <a href="index.html#portfolio" aria-current="page">Portfolio</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="project-hero">
+  <div class="wrap">
+    <a class="back" href="index.html#portfolio">&larr; Portfolio</a>
+    <h1>Search and Rescue Robot</h1>
+    <p class="when">Fall 2025</p>
+    <p class="slot" data-slot="sar-intro">This was a group final project for my Mechanical Design course. As a lead of the mechanical side of the project, building this robot gave me leadership and teamwork skills as well as experience, formulating, designing, and manufacturing functional components of a robotic system.</p>
+    <ul class="stats">
+      <li><b>$271.05</b><span>total cost for the two-robot system</span></li>
+      <li><b>1 kg</b><span>medkit launched by a spring (8.5 lbf/in) mechanism I designed</span></li>
+      <li><b>1 ft</b><span>drop test survived by both robots</span></li>
+      <li><b>11</b><span>person team; I led Babybot and wrote the software</span></li>
+    </ul>
+  </div>
+</div>
+
+<section class="step">
+  <div class="wrap">
+    <div class="split">
+      <div class="txt">
+        <h2 class="slot" data-slot="sar-1-heading">Challenge</h2>
+        <p class="slot" data-slot="sar-1-text">The objective of this project was to design, build, and deploy a “search and rescue robot” capable of traversing an obstacle course and delivering a medical kit to a receptacle. The course included 3 main obstacles: a ramp, a chute, and 12" wall. The final robot needed to be able to operate autonomously in its delivery.</p>
+      </div>
+      <div class="art">
+        <figure><img src="img/projects/search-and-rescue-robot/babybot-photo.jpg" alt="Baby Bot with the medkit deployment mechanism"><figcaption>Baby Bot with its spring-loaded medkit deployment mechanism</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="step band-mist">
+  <div class="wrap">
+    <div class="split rev">
+      <div class="txt">
+        <h2 class="slot" data-slot="sar-2-heading">Action</h2>
+        <p class="slot" data-slot="sar-2-text">Our team decided to build two robots: a “motherbot” which would traverse the ramp and chute and then lift the “babybot” over the wall so that it could deliver the medical kit. In the two decades of the course running this project, we were the first one to propose a “marsupial” double-robot design!</p>
+        <p class="slot">My role on the team involved leading the design and production of babybot, including designing and fabricating some of the components myself. Specifically, I produced a spring-loaded mechanism for delivering the medical kit. Because babybot needed to be small enough to fit inside motherbot, its medkit delivery mechanism needed to fit compactly inside its chassis, necessitating the spring-loaded design that I produced. The mechanism utilizes a compressed spring with a 3D-printed carriage on tracks. A steel catch that I designed and fabricated on the mill and lathe holds the spring in place until a motor rotates the catch to release the med kit.</p>
+        <p class="slot">In addition to this design, I also produced the code for the autonomous navigation for both motherbot and babybot. I implemented proportional controls for both bots applying photoresistors to navigate towards lights on the course, and I used PD controls with distance sensors to permit motherbot to safely navigate the chute without bumping into the walls.</p>
+      </div>
+      <div class="art">
+        <figure><video class="demo" autoplay muted loop playsinline preload="metadata" poster="img/projects/search-and-rescue-robot/motherbot-lift-test-poster.jpg" aria-label="Robot with a raised lifting frame being tested in a hallway"><source src="vid/search-and-rescue-robot/motherbot-lift-test.mp4" type="video/mp4"></video><figcaption>Testing the robot with its lifting frame</figcaption></figure><figure><img src="img/projects/search-and-rescue-robot/babybot-full-assembly-drawing.png" alt="Baby Bot full assembly drawing in four views"><figcaption>Baby Bot full assembly drawing</figcaption></figure>
+      </div>
+    </div>
+    <div class="below sheets">
+      <figure><img src="img/projects/search-and-rescue-robot/medkit-parts-1.png" alt="Medkit key deployment mechanism, parts 1 and 2 of 3"><figcaption>Medkit key deployment mechanism, parts 1 and 2 of 3</figcaption></figure>
+      <figure><img src="img/projects/search-and-rescue-robot/medkit-parts-2.png" alt="Medkit key deployment mechanism, part 3 of 3 and assembly"><figcaption>Medkit key deployment mechanism, part 3 of 3 and the assembled mechanism</figcaption></figure>
+      <figure><img src="img/projects/search-and-rescue-robot/medkit-parts-3.png" alt="Carriage and full medkit deployment assembly drawings"><figcaption>Carriage (3D printed) and the full medkit deployment assembly</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="step">
+  <div class="wrap">
+    <div class="split">
+      <div class="txt">
+        <h2 class="slot" data-slot="sar-3-heading">Results</h2>
+        <p class="slot" data-slot="sar-3-text">Babybot’s spring-loaded release mechanism worked extremely well, reliably delivering the medical kit to the receptacle.</p>
+        <p class="slot">As a system, our robot was able to successfully navigate each component of the obstacle course, one of the two (out of four total) projects that year to do so. Due to motherbot’s high current draw, the motor controllers tended to overload, causing motherbot to only be able to operate for short periods at a time. Therefore, the system was unable to fully complete the course in one continuous run.</p>
+        <p class="slot">Nonetheless, I thoroughly enjoyed the process of formulating a design concept, fabricating the components, and testing them. Throughout the process, I tested several med-kit release mechanisms including a four-bar linkage. Testing each design for its failures gave me valuable hands-on engineering experience that I thoroughly enjoyed.</p>
+      </div>
+      <div class="art">
+        <figure><video class="demo" controls playsinline preload="metadata" poster="img/projects/search-and-rescue-robot/babybot-poster.jpg" aria-label="Baby Bot in motion"><source src="vid/search-and-rescue-robot/babybot-deployment.mp4" type="video/mp4"></video><figcaption>Baby Bot in motion</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Wilson Moyer</span><a href="index.html#contact">Contact</a></div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

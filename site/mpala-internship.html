@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mpala Research Centre internship</title>
+<meta name="claude:search" content="Project page for a summer research internship at Mpala Research Centre in Kenya: software tools for ungulate escape behavior and a baboon accelerometer ethogram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body id="top-of-page">
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Wilson Moyer home">
+      <img class="w" src="img/shared/logo/gear-w.png" alt="">
+      <img class="m" src="img/shared/logo/gear-m.png" alt="">
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#professional">Professional</a>
+      <a href="index.html#portfolio" aria-current="page">Portfolio</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="project-hero">
+  <div class="wrap">
+    <a class="back" href="index.html#portfolio">&larr; Portfolio</a>
+    <h1>Computational Biology for Ungulate and Baboon Studies: Mpala Research Centre</h1>
+    <p class="when">Summer 2026</p>
+    <p class="slot" data-slot="mpala-intro">In the summer of 2026, I spent 8 weeks interning for Dr. Isla Duporge at the Mpala Research Reserve in Kenya. I conducted this internship to give me an opportunity to apply my engineering skills to research in an interdisciplinary ecology-focused environment. This document details the research questions we sought to address and some of my contributions to the project.</p>
+  </div>
+</div>
+<section class="step">
+  <div class="wrap">
+    <div class="split">
+      <div class="txt">
+        <h2 class="slot" data-slot="mpala-1-heading">Project One: Ungulate Escape Behavior</h2>
+        <p class="slot" data-slot="mpala-1-text">The objective of this study was to better understand the collective behavior of zebras, impalas, and oryxes during escapes. These animals exhibit complex social dynamics while evading predators, and understanding the nuances of their behavior during escape events helps improve understanding of the social dynamics of the species as a whole with the goal of ultimately aiding in conservation efforts. To study these animals, we pursued the ungulates on foot while filming them from a drone. We conducted pose estimation using the SLEAP software, producing files with position and heading data for all of the ungulates in the video.</p>
+        <p class="slot" data-slot="mpala-1-text-2">I engaged in the field studies to collect the ungulate escape behavior, and for analyzing the data, I developed software tools for post-processing the videos. The drone software cut videos longer than 3 minutes into multiple separate videos, which also included extraneous footage at the beginning and end, which needed to be cropped. Our original plan was to use Adobe Premier Pro to edit the footage, but it struggled to handle minutes of high-resolution drone footage, and took 15 minutes to process a single video. While collecting upwards of 8 videos per day, this presented a major post-processing hurdle for our project. To address this, I built software in Python which leveraged ffmpeg to splice the videos together, and a lightweight GUI which permitted easy cropping of the start and end of the videos. This process ran much faster, reducing the process to 10 seconds per video.</p>
+        <p class="slot" data-slot="mpala-1-text-3">In addition to the post-processing step, I developed software to analyze the video and movement data. I built a Python GUI which displayed statistics for the ungulate chases. On a frame-by-frame basis, the GUI was capable of plotting 11 different statistics, which could be visualized individually or against other statistics on an x-y-colorbar plot, including orientation, velocity, nearest neighbor distance, and distance from the back of the herd. On a full video basis, the GUI displayed 8 group behavior statistics which could be plotted against time or against other statistics, including polarization (alignment), average angular velocity, and average nearest neighbor distance. The program was capable of taking in a group of video data to plot macroscopic trends across videos, including herd size, average polarization, and average distance between ungulates in a minimum spanning tree constructed with the ungulate positions. These plots helped us to develop concrete statistics to describe the ungulate behaviors, and will be utilized for an academic paper in which I will be a co-author.</p>
+      </div>
+      <div class="art">
+        <figure><img src="img/projects/mpala-zebra/fig1-zebra-sleap-labels.jpg" alt="Drone view of zebras with head and tail points labeled in SLEAP"><figcaption data-slot="mpala-cap-1">Figure 1. Zebra positions labeled in SLEAP</figcaption></figure>
+        <figure><img src="img/projects/mpala-zebra/fig2-zebra-heading.jpg" alt="Drone frame of a zebra herd beside a polar plot of each zebra heading"><figcaption data-slot="mpala-cap-2">Figure 2. Demonstration of zebra heading data for a single frame of data (global heading shown in black)</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="step band-mist">
+  <div class="wrap">
+    <div class="split rev">
+      <div class="txt">
+        <h2 class="slot" data-slot="mpala-2-heading">Project Two: Baboon Accelerometer Ethogram</h2>
+        <p class="slot" data-slot="mpala-2-text">The goal of this project was to match baboon accelerometer data from their collars to their behavior. While ethograms of baboon behavior are useful for understanding their social dynamics and tracking their status in order to avoid adverse baboon-human interactions, recording their behavior from videos and field biology is a time-intensive process. To address this, we collected baboon video data and accelerometer data with the goal of developing an automated baboon behavior detection algorithm from remote accelerometer data.</p>
+        <p class="slot" data-slot="mpala-2-text-2">In addition to aiding with the data collection, my role in this project consisted of developing a pipeline to annotate baboon behavior from videos, match their annotations with accelerometer collar data, and compile the results for training in a neural network. I built a three-step pipeline process in Python. The first step was a tool to facilitate ease of annotating baboon behaviors: with a video as input, the GUI permitted researchers to watch the video, insert annotations using keyboard shortcuts, and develop and customize an ethogram of behaviors to track. Because baboons are difficult to distinguish from each other, the second tool served to match the annotated ethogram to accelerometer data. This operated by displaying the baboon behavior alongside the accelerometer data synchronized by timestamp, so that researchers could easily match identifiable moments (such as a jump, or a transition from stationary to walking) with accelerometer data. The last tool that I developed was an exporter, which isolated each individual behavior such that they could be fed into an identification neural network with both a label (the behavior) and corresponding accelerometer data. The data pipeline is detailed in Figures 3 to 5 below. Overall, this pipeline facilitated ease of annotation and data-processing of the baboon behavior, and is currently being prepared for inclusion in an academic publication in which I will be a co-author.</p>
+      </div>
+      <div class="art">
+        <figure><a class="zoomlink" href="#mpala-fig3"><img src="img/projects/mpala-zebra/fig3-behavior-annotation.jpg" alt="Behavior logger window with a baboon video, a table of behavior state transitions and an ethogram hotkey table"></a><figcaption data-slot="mpala-cap-3">Figure 3. Behavior annotation (click to zoom in)</figcaption></figure>
+        <div class="lightbox" id="mpala-fig3"><a href="#top-of-page" aria-label="Close"><img src="img/projects/mpala-zebra/fig3-behavior-annotation.jpg" alt="Behavior logger window with a baboon video, a table of behavior state transitions and an ethogram hotkey table"></a></div>
+        <figure><a class="zoomlink" href="#mpala-fig4"><img src="img/projects/mpala-zebra/fig4-accelerometer-matching.jpg" alt="Alignment window showing a baboon video above accelerometer waveforms and offset sliders"></a><figcaption data-slot="mpala-cap-4">Figure 4. Accelerometer matching (click to zoom in)</figcaption></figure>
+        <div class="lightbox" id="mpala-fig4"><a href="#top-of-page" aria-label="Close"><img src="img/projects/mpala-zebra/fig4-accelerometer-matching.jpg" alt="Alignment window showing a baboon video above accelerometer waveforms and offset sliders"></a></div>
+        <figure><a class="zoomlink" href="#mpala-fig5"><img src="img/projects/mpala-zebra/fig5-data-separation-export.jpg" alt="Gallery window of aligned accelerometer traces for each annotated behavior"></a><figcaption data-slot="mpala-cap-5">Figure 5. Data separation and export (click to zoom in)</figcaption></figure>
+        <div class="lightbox" id="mpala-fig5"><a href="#top-of-page" aria-label="Close"><img src="img/projects/mpala-zebra/fig5-data-separation-export.jpg" alt="Gallery window of aligned accelerometer traces for each annotated behavior"></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="step">
+  <div class="wrap">
+    <div class="txt">
+        <h2 class="slot" data-slot="mpala-3-heading">Outlook</h2>
+        <p class="slot" data-slot="mpala-3-text">This project gave me the opportunity to develop a versatile skillset while growing as a researcher in an interdisciplinary field. Specifically, engaging in this project gave me experience in database development and management, planning and executing experimental design which adapted to the uncertain environmental conditions and animal behavior, and developing powerful and user-friendly research software tools.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Wilson Moyer</span><a href="index.html#contact">Contact</a></div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

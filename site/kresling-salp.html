@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bioinspired Kresling origami underwater vehicle</title>
+<meta name="claude:search" content="Project page for an origami-actuated underwater robot inspired by the salp, built for Princeton CEE 345.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>.split .art.kgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.split .art.kgrid figure{margin:0}.split .art.kgrid figure img{height:225px;max-height:none;width:100%;object-fit:contain;background:#fff}.split .art.kgrid figcaption{font-size:.78rem}@media (max-width:860px){.split .art.kgrid{grid-template-columns:1fr}}</style>
+</head>
+<body id="top-of-page">
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Wilson Moyer home">
+      <img class="w" src="img/shared/logo/gear-w.png" alt="">
+      <img class="m" src="img/shared/logo/gear-m.png" alt="">
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#professional">Professional</a>
+      <a href="index.html#portfolio" aria-current="page">Portfolio</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="project-hero">
+  <div class="wrap">
+    <a class="back" href="index.html#portfolio">&larr; Portfolio</a>
+    <h1>Bioinspired Underwater Vehicle Driven by Kresling Origami Actuation</h1>
+    <p class="when">Fall 2025</p>
+    <p class="slot" data-slot="kres-intro">Project as a part of Princeton's Origami Engineering Class (CEE 345) final project</p>
+  </div>
+</div>
+<section class="step">
+  <div class="wrap">
+    <div class="split">
+      <div class="txt">
+        <h2 class="slot" data-slot="kres-1-heading">Challenge</h2>
+        <p class="slot" data-slot="kres-1-text">In this project, a team of 3 other students and I set out to develop a robot which could traverse underwater using Kresling origami actuation inspired by the salp, a small tunicate which moves through the water with jet propulsion. The design consisted of a pair of one-way valves on either end of a chassis consisting of an origami Kresling. By actuating the Kresling, the change in volume expels water out of the rear valve, resulting in forward propulsion. Our goal was to produce a robot which would have a low environmental impact on local ecosystems by avoiding noise pollution caused by traditional propeller-driven robots.</p>
+      </div>
+      <div class="art">
+        <figure><a class="zoomlink" href="#kres-design"><img src="img/projects/kresling/initial-design.png" alt="Hand-drawn diagram of the preliminary team design: inlet, Kresling body, motor and exit with volume change calculations"></a><figcaption data-slot="kres-cap-5">Preliminary team design (click to zoom in)</figcaption></figure>
+        <div class="lightbox" id="kres-design"><a href="#top-of-page" aria-label="Close"><img src="img/projects/kresling/initial-design.png" alt="Hand-drawn diagram of the preliminary team design: inlet, Kresling body, motor and exit with volume change calculations"></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="step band-mist">
+  <div class="wrap">
+    <div class="split rev">
+      <div class="txt">
+        <h2 class="slot" data-slot="kres-2-heading">Action</h2>
+        <p class="slot" data-slot="kres-2-text">My role in the team consisted of both theoretical coding design and manufacturing:</p>
+        <p class="slot" data-slot="kres-2-text-2"><b>Theory and Coding:</b> I designed software in python to calculate the geometry of the Kresling in order to optimize our cutting pattern for the origami chassis. The code calculated the change in volume of the Kresling during actuation in order to derive propulsion capacity. For adequate sizing, the code determined the folded and unfolded geometry in order to produce a chassis with maximum volume change while accommodating a central shaft for actuation. This code also produced a simulation of what the Kresling would look like and how its volume would evolve as it compressed. After making these calculations and selecting Kresling design parameters, the code produced a .dxf file which we used with a laser cutter to engrave a folding pattern into PET plastic.</p>
+        <p class="slot" data-slot="kres-2-text-3"><b>Manufacturing:</b> I designed and manufactured the housing for the Kresling actuation. I built the design in CAD and 3D printed it with PETG plastic. The housing held a one-way valve on either end of the robot, and attached to a servo motor for actuation. I also worked with the team to modulate the PET thickness for optimal material properties, and cut it on the laser cutter.</p>
+      </div>
+      <div class="art kgrid">
+        <figure><img src="img/projects/kresling/radius-vs-height.png" alt="Plot of minimum effective radius versus extended length H for a 6-sided Kresling"><figcaption data-slot="kres-cap-2">Minimum internal radius (folded) vs height (unfolded) of 6-sided Kresling with 4.7 cm edge length. The Kresling needed to fit around a shaft of radius 1.4 cm.</figcaption></figure>
+        <figure><img src="img/projects/kresling/folding-simulation.png" alt="Simulated Kresling folding next to a plot of volume versus twist angle"><figcaption data-slot="kres-cap-3">Kresling folding simulation and volume change generated by code</figcaption></figure>
+        <figure><a class="zoomlink" href="#kres-pattern"><img src="img/projects/kresling/cutting-pattern.png" alt="Kresling folding pattern with mountain and valley fold lines in a CAD program"></a><figcaption data-slot="kres-cap-4">Folding pattern generated by code (click to zoom in)</figcaption></figure>
+        <div class="lightbox" id="kres-pattern"><a href="#top-of-page" aria-label="Close"><img src="img/projects/kresling/cutting-pattern.png" alt="Kresling folding pattern with mountain and valley fold lines in a CAD program"></a></div>
+        <figure><img src="img/projects/kresling/kresling-cad.png" alt="CAD model of the Kresling origami chassis and actuation housing"><figcaption data-slot="kres-cap-1">Kresling CAD</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="step">
+  <div class="wrap">
+    <div class="split rev">
+      <div class="txt">
+        <h2 class="slot" data-slot="kres-3-heading">Results</h2>
+        <p class="slot" data-slot="kres-3-text">The Kresling was successfully able to actuate with the servo motor, extending and compressing. The laser cut design fit the design parameters, fitting around the central shaft with less than 1 millimeter of wasted space, demonstrating the success of the code's geometry calculations. The work demonstrated a strong proof of concept, with further development needed to achieve full self-propulsion in water. The project culminated in a written report and a presentation of our final Kresling project, as shown to the left.</p>
+      </div>
+      <div class="art">
+        <figure><a class="zoomlink" href="#kres-final"><img src="img/projects/kresling/final-display.jpg" alt="Final Kresling robot on a display table beside origami models, with the folding simulation running on a laptop"></a><figcaption data-slot="kres-cap-6">Final Kresling robot at the project showcase (click to zoom in)</figcaption></figure>
+        <div class="lightbox" id="kres-final"><a href="#top-of-page" aria-label="Close"><img src="img/projects/kresling/final-display.jpg" alt="Final Kresling robot on a display table beside origami models, with the folding simulation running on a laptop"></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Wilson Moyer</span><a href="index.html#contact">Contact</a></div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>
