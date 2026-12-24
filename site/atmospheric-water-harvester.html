@@ -9,8 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
+<style>.awh-live{max-width:620px;margin:34px auto 0}.awh-live img{width:100%;height:auto;border:1px solid #d5dfeb;background:#fff}.awh-live figcaption{text-align:center;font-size:.85rem;margin-top:8px}</style>
 </head>
-<body>
+<body id="top-of-page">
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="index.html" aria-label="Wilson Moyer home">
@@ -59,12 +60,17 @@
 <section class="step band-mist">
   <div class="wrap">
     <h2>Action</h2>
-    <p>I designed the modular testbed in Fusion 360. The design functions in two stages. The first functions by flowing cool air over silica gel beads, permitting them to adsorb its water. The second stage flows hot air by the silica, forcing it to release its water, producing warm, humid air that can subsequently be cooled to condense the water. In order to permit rapid prototyping and modification, I designed a modular interface between components of a stacked duct design. This promoted an iterative design process. When testing indicated that the copper tubing heat exchanger was insufficient for desorbing the water from the silica desiccant, the modular design permitted me to quickly replace the heat exchanger with a much more effective fin-tube heat exchanger.</p>
+    <div class="split">
+      <div class="txt">
+        <p>I designed the modular testbed in Fusion 360. The design functions in two stages. The first functions by flowing cool air over silica gel beads, permitting them to adsorb its water. The second stage flows hot air by the silica, forcing it to release its water, producing warm, humid air that can subsequently be cooled to condense the water. In order to permit rapid prototyping and modification, I designed a modular interface between components of a stacked duct design. This promoted an iterative design process. When testing indicated that the copper tubing heat exchanger was insufficient for desorbing the water from the silica desiccant, the modular design permitted me to quickly replace the heat exchanger with a much more effective fin-tube heat exchanger.</p>
     <p>In order to monitor, test, and evaluate the design, I mounted 2 SHT31X humidity and temperature sensors in each chamber of the duct. For calculating the efficiency of the design, I stationed a flow meter in the water inlet of the heat exchangers and two thermistors at each inlet and outlet. I collected this data using an Arduino and displayed the results in real time using Python.</p>
-    <div class="figs">
-      <figure><img src="img/projects/atmospheric-water-harvester/assembly-render.png" alt="CAD render of the stacked, modular duct assembly"><figcaption>Atmospheric water harvester CAD</figcaption></figure>
-      <figure><img src="img/projects/atmospheric-water-harvester/desorption-run-plot.png" alt="Plot of live sensor measurements during a full desorption run"><figcaption>Live measurement display</figcaption></figure>
+      </div>
+      <div class="art">
+        <figure><img src="img/projects/atmospheric-water-harvester/assembly-render.png" alt="CAD render of the stacked, modular duct assembly"><figcaption>Atmospheric water harvester CAD</figcaption></figure>
+      </div>
     </div>
+    <figure class="awh-live"><a class="zoomlink" href="#awh-live"><img src="img/projects/atmospheric-water-harvester/desorption-run-plot.png" alt="Plot of live sensor measurements during a full desorption run"></a><figcaption>Live measurement display (click to zoom in)</figcaption></figure>
+    <div class="lightbox" id="awh-live"><a href="#top-of-page" aria-label="Close"><img src="img/projects/atmospheric-water-harvester/desorption-run-plot.png" alt="Plot of live sensor measurements during a full desorption run"></a></div>
   </div>
 </section>
 

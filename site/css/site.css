@@ -25,10 +25,11 @@ h1,h2,h3{font-family:var(--font-display);text-transform:uppercase;letter-spacing
 .logo{position:relative;width:84px;height:52px;flex:none;display:block}
 .logo img{position:absolute;width:44px;height:auto;will-change:transform}
 .logo .w{left:0;top:2px}
-.logo .m{left:36px;top:8px}
+.logo .m{left:37.5px;top:7.5px}
 .site-header nav{display:flex;gap:22px;flex-wrap:wrap}
 .site-header nav a{color:var(--white);text-decoration:none;font-family:var(--font-display);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;padding:6px 0;border-bottom:2px solid transparent}
-.site-header nav a:hover,.site-header nav a[aria-current="page"]{border-color:var(--green);color:var(--green)}
+.site-header nav a[aria-current="page"]{border-color:var(--green);color:var(--green)}
+@media (hover:hover){.site-header nav a:hover{border-color:var(--green);color:var(--green)}}
 
 /* hero */
 .hero{position:relative;background:var(--navy);color:var(--white);overflow:hidden}
@@ -90,8 +91,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 /* project page */
 .project-hero{background:var(--navy);color:var(--white);padding:56px 0}
-.project-hero h1{font-size:clamp(1.3rem,3.2vw,2.1rem);max-width:30ch}
-.project-hero p{max-width:62ch;margin:18px 0 0;font-size:1.1rem}
+.project-hero h1{font-size:clamp(1.3rem,3.2vw,2.1rem);max-width:min(100%,64ch);text-wrap:wrap}
+.project-hero p{max-width:96ch;margin:18px 0 0;font-size:1.1rem}
 .back{display:inline-block;margin-bottom:20px;color:var(--green);font-family:var(--font-display);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
 .step{padding:56px 0}
 .step h2{font-size:1.25rem;margin-bottom:18px;display:flex;align-items:center;gap:14px}
@@ -272,3 +273,19 @@ ul.stats{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-co
 
 .when{font-family:var(--font-display);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green,#7fb069);margin:0 0 10px}.card .when{color:#5f7a45;margin:0 0 8px}.project-hero .when{margin:14px 0 16px}
 .more-exp{margin:34px 0 0;padding:16px 20px;border-left:4px solid var(--green,#7fb069);background:#fff;font-size:1rem}.more-exp a{font-weight:600;white-space:nowrap}
+
+#timeline{scroll-margin-top:96px}
+.split .art img.noborder,.noborder{border:0!important}
+
+/* phones: compact two-row header, no hover tooltips (they widened the page), no sticky hover */
+@media (max-width:640px){
+  .site-header .wrap{height:auto;flex-direction:column;align-items:flex-start;gap:4px;padding-top:8px;padding-bottom:4px}
+  .logo{width:62px;height:38px}
+  .logo img{width:32px}
+  .logo .w{left:0;top:1.5px}
+  .logo .m{left:27.3px;top:5.5px}
+  .site-header nav{flex-wrap:nowrap;gap:0;width:100%;justify-content:space-between}
+  .site-header nav a{font-size:.6rem;letter-spacing:.09em;padding:4px 0}
+}
+@media (hover:none),(max-width:760px){.pills li[data-src]::after{display:none}}
+html,body{overflow-x:clip}
