@@ -85,7 +85,7 @@
   var map = [];
   links.forEach(function (a) {
     var h = a.getAttribute('href');
-    if (h === 'index.html') map.push({ a: a, el: null });
+    if (h === 'index.html' || h === './') map.push({ a: a, el: null });
     else if (h && h.charAt(0) === '#') {
       var el = document.querySelector(h);
       if (el) map.push({ a: a, el: el });
@@ -117,7 +117,7 @@
 // On the home page, "Home" and the logo scroll to the top instead of reloading the page.
 (function () {
   if (!document.getElementById('professional')) return;
-  document.querySelectorAll('a[href="index.html"]').forEach(function (a) {
+  document.querySelectorAll('a[href="index.html"], a[href="./"]').forEach(function (a) {
     a.addEventListener('click', function (e) {
       e.preventDefault();
       var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
