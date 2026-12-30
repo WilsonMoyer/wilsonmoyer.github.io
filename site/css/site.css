@@ -293,3 +293,6 @@ html,body{overflow-x:clip}
 /* professional panel: background fits the text width with a small margin */
 .intro-panel{width:fit-content;max-width:100%;margin:0 auto;padding:30px 34px}
 @media (max-width:640px){.intro-panel{padding:26px 20px}}
+
+.solo{max-width:560px;margin-left:auto;margin-right:auto}.solo img{width:100%;height:auto;border-radius:4px}
+.solo+.sheets{margin-top:34px}
